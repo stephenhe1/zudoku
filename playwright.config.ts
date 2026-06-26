@@ -1,6 +1,6 @@
 import { defineConfig } from "@playwright/test";
 
-const PORT = 3077;
+const PORT = 4321;
 
 export default defineConfig({
   testDir: "./e2e",
